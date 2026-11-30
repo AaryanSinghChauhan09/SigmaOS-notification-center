@@ -1,1 +1,0 @@
-/home/aaryansinghchauhan/sigmaos-work/SigmaOS-notification-center/target/debug/sigmaos-notification-center: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-notification-center/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-notification-center/src/main.rs
