@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "omacom.notification-center",
-  "name": "Omarchy Notification Center",
+  "name": "SigmaOS Notification Center",
   "version": "1.0.0",
-  "author": "Omarchy",
+  "author": "SigmaOS",
   "license": "MIT",
-  "description": "Bar popup for pending and recent Omarchy notifications",
+  "description": "Bar popup for pending and recent SigmaOS notifications",
   "kinds": [
     "bar-widget"
   ],

@@ -33,19 +33,19 @@ function summaryStartsWithGlyph(summary) {
 
 function shouldBypassDnd(notification, criticalUrgency) {
   var appName = String((notification && notification.appName) || "")
-  if (appName === "omarchy-action") return true
+  if (appName === "sigmaos-action") return true
   return appName === "notify-send" && notification && notification.urgency === criticalUrgency
 }
 
 function isEphemeralApp(appName) {
   var name = String(appName || "")
-  return name === "notify-send" || name === "omarchy-action"
+  return name === "notify-send" || name === "sigmaos-action"
 }
 
 function glyphFromHints(hints) {
   try {
     if (hints) {
-      var glyph = hints["omarchy-glyph"]
+      var glyph = hints["sigmaos-glyph"]
       if (glyph !== undefined && glyph !== null) return String(glyph)
     }
   } catch (e) {
