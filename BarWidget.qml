@@ -7,7 +7,7 @@ import "NotificationLogic.js" as NotificationLogic
 
 BarWidget {
   id: root
-  moduleName: "omacom.notification-center"
+  moduleName: "AaryanSinghChauhan09.notification-center"
 
 
   property bool popupOpen: false
