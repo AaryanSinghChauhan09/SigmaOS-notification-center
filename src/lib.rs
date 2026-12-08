@@ -88,7 +88,7 @@ impl Notification {
             priority: Priority::Normal,
             timestamp: SystemTime::now()
                 .duration_since(UNIX_EPOCH)
-                .unwrap()
+                .unwrap_or_default()
                 .as_secs(),
             dismissed: false,
             acknowledged: false,
