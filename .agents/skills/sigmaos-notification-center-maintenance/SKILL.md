@@ -1,6 +1,6 @@
 ---
 name: sigmaos-notification-center-maintenance
-description: Maintain SigmaOS-notification-center (sigmaos): Maintain SigmaOS-notification-center implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-notification-center (sigmaos): Maintain SigmaOS-notification-center implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-notification-center Maintenance & Parity Skill
