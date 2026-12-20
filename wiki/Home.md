@@ -1,6 +1,6 @@
 # SigmaOS-notification-center
 
-SigmaOS -notification-center component.
+SigmaOS notification center - notification management with priorities and actions.
 
 ## Overview
 
