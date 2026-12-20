@@ -1,5 +1,6 @@
 [component]
 name = "notification-center"
+description = "SigmaOS notification center - notification management with priorities and actions"
 id = "sigmaos-notification-center"
 kind = "component"
 license = "GPL-3.0-or-later"
