@@ -6,7 +6,7 @@ SigmaOS notification center - notification management with priorities and action
 
 SigmaOS-notification-center is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-notification-center`
 
 **Depends on:** (none)
 
