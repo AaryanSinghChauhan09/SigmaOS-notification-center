@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:**  notification center
+- **Description:**  SigmaOS notification center - notification management with priorities and actions
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `notification-center` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
