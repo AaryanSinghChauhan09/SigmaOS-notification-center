@@ -2,9 +2,9 @@
 
 - **Description:** SigmaOS notification center - notification management with priorities and actions
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~498 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-notification-center`
 
 ## CLI
